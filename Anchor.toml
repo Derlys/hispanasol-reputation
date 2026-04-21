@@ -6,13 +6,13 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-rewards = "BnDHTm8STTk5nCQ213nTvpPcbrnmQVd6gEY8vhStv5YX"
+rewards = "3kmuW9QKnmGUWHH9DUZppZt2fbfNqUPTEGvQXseSXVqG"
 
 [provider]
 cluster = "localnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
-test = "bunx jest --preset ts-jest"
+test = "bunx jest --runInBand --watchman=false"
 
 [hooks]
